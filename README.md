@@ -36,11 +36,11 @@
 
 **## 📂 Featured Projects**
 
-**- 🔍 \*\*\[Phishing Detector](https://github.com/arpitadatta05/phishing-detector)\*\* - Python + Flask se fake website pakadne wala project**
+**- 🔍 \*\*\[Phishing Detector](https://github.com/arpitabatra45/phishing-detector)\*\* - Python + Flask se fake website pakadne wala project**
 
-**- 📝 \*\*\[Report-Cyber-Security](https://github.com/arpitadatta05/report-cyber-security)\*\* - Cyber Security Lab Reports**
+**- 📝 \*\*\[Report-Cyber-Security](https://github.com/arpitabatra45/report-cyber-security)\*\* - Cyber Security Lab Reports**
 
-**- 🧪 \*\*\[CSE103 Lab — LAB 3](https://github.com/arpitadatta05/cse103-lab-LAB3)\*\* - Git workflows, API interaction, Markdown**
+**- 🧪 \*\*\[CSE103 Lab — LAB 3](https://github.com/arpitabatra45/cse103-lab-LAB3)\*\* - Git workflows, API interaction, Markdown**
 
 
 
@@ -54,7 +54,7 @@
 
 **- 💼 LinkedIn : https://www.linkedin.com/in/arpita-batra**
 
-**- 📧 Email : \[Apna college email yaha likh do]**
+**- 📧 Email : 2601830003@krmu.edu.in
 
 
 
